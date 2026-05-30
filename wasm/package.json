@@ -1,0 +1,16 @@
+{
+  "name": "@genome-aligner/wasm",
+  "version": "0.1.0",
+  "description": "Wasm bindings for genome sequence alignment",
+  "main": "pkg/genome_aligner.js",
+  "types": "pkg/genome_aligner.d.ts",
+  "files": [
+    "pkg"
+  ],
+  "scripts": {
+    "build": "wasm-pack build --target web --out-dir pkg",
+    "build:client": "wasm-pack build --target web --out-dir ../client/src/wasm",
+    "test": "wasm-pack test --headless --chrome",
+    "clean": "rm -rf pkg"
+  }
+}

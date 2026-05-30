@@ -1,0 +1,13 @@
+@HD	VN:1.6	SO:coordinate
+@SQ	SN:chr1	LN:480
+@PG	ID:bwa	PN:bwa	VN:0.7.17-r1188	CL:bwa mem example.fasta reads.fq
+read1	0	chr1	1	60	20M	*	0	0	ATCGATCGATCGATCGATCG	~~~~~~~~~~~~~~~~~~~~
+read2	0	chr1	11	60	20M	*	0	0	CGATCGATCGATCGATCGAT	~~~~~~~~~~~~~~~~~~~~
+read3	16	chr1	26	60	20M	*	0	0	GATCGATCGATCGATCGATC	~~~~~~~~~~~~~~~~~~~~
+read4	0	chr1	36	60	20M	*	0	0	ATCGATCGATCGATCGATCG	~~~~~~~~~~~~~~~~~~~~
+read5	0	chr1	50	60	20M	*	0	0	CGATCGATCGATCGATCGAT	~~~~~~~~~~~~~~~~~~~~
+read6	16	chr1	65	60	20M	*	0	0	GATCGATCGATCGATCGATC	~~~~~~~~~~~~~~~~~~~~
+read7	0	chr1	75	60	20M	*	0	0	ATCGATCGATCGATCGATCG	~~~~~~~~~~~~~~~~~~~~
+read8	0	chr1	100	60	20M	*	0	0	ATCGATCGATCGATCGATCG	~~~~~~~~~~~~~~~~~~~~
+read9	16	chr1	150	60	20M	*	0	0	GATCGATCGATCGATCGATC	~~~~~~~~~~~~~~~~~~~~
+read10	0	chr1	200	60	20M	*	0	0	ATCGATCGATCGATCGATCG	~~~~~~~~~~~~~~~~~~~~
